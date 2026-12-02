@@ -47,21 +47,23 @@ export default function About() {
           </div>
 
           <div className="lg:col-span-5 lg:pt-16">
-            <Reveal delay={0.15}>
-              <div className="relative border-s-2 border-racing ps-6">
-                <p className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70">
-                  {a.label}
-                </p>
-                <ul className="mt-5 space-y-4">
-                  {a.highlights.map((h) => (
-                    <li key={h} className="flex items-center gap-3">
-                      <span className="h-[6px] w-[6px] shrink-0 bg-gold" />
-                      <span className="font-heading text-lg font-medium text-ink">{h}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </Reveal>
+            {a.highlights.length > 0 && (
+              <Reveal delay={0.15}>
+                <div className="relative border-s-2 border-racing ps-6">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.26em] text-ink/70">
+                    {a.label}
+                  </p>
+                  <ul className="mt-5 space-y-4">
+                    {a.highlights.map((h) => (
+                      <li key={h} className="flex items-center gap-3">
+                        <span className="h-[6px] w-[6px] shrink-0 bg-gold" />
+                        <span className="font-heading text-lg font-medium text-ink">{h}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
 
             <Reveal delay={0.22}>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row">
