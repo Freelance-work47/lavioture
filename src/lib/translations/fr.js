@@ -2,7 +2,7 @@
   waMessage: 'Bonjour LAVOITURE, je souhaite prendre rendez-vous.',
   nav: {
     home: 'Accueil', about: 'Qui sommes-nous', services: 'Nos services', work: 'Nos résultats',
-    reviews: 'Avis clients', contact: 'Contact', book: 'Prendre rendez-vous', call: 'Appeler',
+    reviews: 'Avis clients', contact: 'Nous contacter', book: 'PRENDRE RENDEZ-VOUS', call: 'Appeler',
     open: 'Ouvrir le menu', close: 'Fermer le menu', language: 'Langue',
   },
   hero: {
@@ -10,6 +10,11 @@
     title: 'LAVOITURE',
     headline: 'L’EXCELLENCE DU DETAILING AUTOMOBILE',
     text: 'Redonnez à votre véhicule son éclat d’origine. Expertise, précision et protection haut de gamme depuis 2020.',
+    textLines: [
+      'Redonnez à votre véhicule son éclat d’origine.',
+      'Expertise, précision et protection haut de gamme',
+    ],
+    textEmphasis: 'DEPUIS 2020',
     services: 'Découvrir nos services',
     book: 'Prendre rendez-vous',
     scroll: 'Défiler',
@@ -28,7 +33,7 @@
     p2: 'Aujourd’hui, nous offrons un service complet et personnalisé pour que chaque voiture reste propre, protégée et éclatante au quotidien.',
     highlights: [],
     ctaServices: 'Nos services',
-    ctaContact: 'Contactez-nous',
+    ctaContact: 'Nous contacter',
   },
   services: {
     label: 'Nos services',
@@ -46,6 +51,13 @@
           'Maquillage / Remplissage', 'Lifting Complet', 'Rénovation Phares Optiques',
           'Detailing intérieur et extérieur', 'Jantes & pneus', 'Vitres hydrophobes',
         ],
+        promo: {
+          badge: 'Offre spéciale',
+          title: 'LIFTING PRO + LUSTRAGE PRO : A SEULEMENT 24 500 DA',
+          text: 'Profitez de notre promotion en cours sur le detailing premium.',
+          cta: 'Promotion',
+          message: 'Bonjour LAVOITURE, je souhaite profiter de la promotion sur le detailing.',
+        },
         cta: 'Découvrir le detailing',
       },
       {
@@ -66,30 +78,9 @@
       {
         id: 'ppf',
         tag: 'Protection peinture',
-        title: 'PRECISION PAINT PROTECTION FILM',
+        title: 'PPF ( PAINT PROTECTION FILM )',
         accent: 'PROTECTION PEINTURE HAUT DE GAMME !',
         desc: 'Le PPF (Paint Protection Film) est un film transparent haute protection appliqué sur la carrosserie de votre voiture. Il préserve la peinture contre les rayures, éclats, UV et agressions du quotidien, tout en gardant l’apparence d’origine de votre véhicule.',
-        slogan: 'PROTÉGEZ LA BEAUTÉ — PRÉSERVEZ L’EXCELLENCE — LA TECHNOLOGIE PPF COMME UN BOUCLIER.',
-        blocks: [
-          {
-            title: 'NOS SERVICES',
-            items: [
-              'Pose complète ou partielle selon vos besoins.',
-              'Protection des zones sensibles : capot, boucliers, rétroviseurs.',
-              'Film auto-cicatrisant pour les micro-rayures.',
-              'Maintenance et retouches professionnelles.',
-              'PPF pré-découpé, pour une protection rapide et parfaitement ajustée.',
-            ],
-          },
-          {
-            title: 'POURQUOI LE PPF ?',
-            items: [
-              'Maintient la valeur de votre véhicule.',
-              'Protège votre investissement.',
-              'Fait économiser de l’argent.',
-            ],
-          },
-        ],
         cta: 'Découvrir le PPF',
       },
       {
@@ -104,17 +95,9 @@
     ],
     ppf: {
       label: 'Technologie PPF',
-      title: 'PPF',
       accent: 'LA PROTECTION, COUCHE PAR COUCHE',
       intro: 'Un film TPU premium composé de plusieurs couches, appliqué sur la carrosserie pour former un bouclier invisible.',
       cta: 'Découvrir le PPF',
-      promo: {
-        badge: 'Promotion',
-        title: 'Offre spéciale sur le PPF',
-        text: 'Profitez de notre promotion en cours sur la protection peinture PPF.',
-        cta: 'J’en profite',
-        message: 'Bonjour LAVOITURE, je souhaite profiter de la promotion sur le PPF.',
-      },
       features: [
         { title: 'ANTI-RAYURES', text: 'Protège contre les micro-rayures du quotidien.' },
         { title: 'ANTI-GRAVILLONS', text: 'Résiste aux impacts et éclats de pierres sur la route.' },
@@ -152,22 +135,22 @@
   },
   reviews: {
     label: 'Avis clients',
-    title: 'ILS NOUS FONT CONFIANCE',
+    title: 'ILS NOUS ONT FAIT CONFIANCE',
     accent: 'AVIS CLIENTS',
     intro: 'Les avis publiés par nos clients sur Google.',
     meta: [
-      '1 avis · il y a 3 semaines · Nouveau',
       'Local Guide · 11 avis · 37 photos · il y a un an',
       'Local Guide · 32 avis · 6 photos · il y a 2 ans',
       'Local Guide · 15 avis · 22 photos · il y a 2 ans',
       '1 avis · il y a 2 ans',
+      '1 avis · il y a 3 semaines · Nouveau',
     ],
     summary: '5 avis · 5 étoiles',
     cta: 'Réserver un service',
   },
   contact: {
     label: 'Contact',
-    title: 'PRENONS RENDEZ-VOUS',
+    title: 'PRENDRE RENDEZ-VOUS',
     intro: 'Remplissez le formulaire : votre demande part directement sur WhatsApp.',
     form: {
       name: 'Nom',

@@ -2,7 +2,7 @@
   waMessage: 'Hello LAVOITURE, I would like to book an appointment.',
   nav: {
     home: 'Home', about: 'About us', services: 'Our services', work: 'Our results',
-    reviews: 'Reviews', contact: 'Contact', book: 'Book now', call: 'Call',
+    reviews: 'Reviews', contact: 'Contact us', book: 'Book an appointment', call: 'Call',
     open: 'Open menu', close: 'Close menu', language: 'Language',
   },
   hero: {
@@ -10,6 +10,11 @@
     title: 'LAVOITURE',
     headline: 'THE EXCELLENCE OF AUTOMOTIVE DETAILING',
     text: 'Give your vehicle back its original shine. Expertise, precision and premium protection since 2020.',
+    textLines: [
+      'Give your vehicle back its original shine.',
+      'Expertise, precision and premium protection',
+    ],
+    textEmphasis: 'SINCE 2020',
     services: 'Discover our services',
     book: 'Book an appointment',
     scroll: 'Scroll',
@@ -46,6 +51,13 @@
           'Touch-up / filling', 'Full lift finish', 'Headlight restoration',
           'Interior and exterior detailing', 'Wheels & tyres', 'Hydrophobic glass',
         ],
+        promo: {
+          badge: 'Special offer',
+          title: 'PRO LIFT + PRO POLISH: ONLY 24,500 DA',
+          text: 'Enjoy our current promotion on premium detailing.',
+          cta: 'Promotion',
+          message: 'Hello LAVOITURE, I would like to take advantage of the detailing promotion.',
+        },
         cta: 'Discover detailing',
       },
       {
@@ -66,30 +78,9 @@
       {
         id: 'ppf',
         tag: 'Paint protection',
-        title: 'PRECISION PAINT PROTECTION FILM',
+        title: 'PPF ( PAINT PROTECTION FILM )',
         accent: 'HIGH-END PAINT PROTECTION!',
         desc: 'PPF (Paint Protection Film) is a transparent high-protection film applied to your car’s bodywork. It preserves the paint against scratches, stone chips, UV and daily aggression while keeping your vehicle’s original look.',
-        slogan: 'PROTECT THE BEAUTY — PRESERVE EXCELLENCE — PPF TECHNOLOGY AS A SHIELD.',
-        blocks: [
-          {
-            title: 'OUR SERVICES',
-            items: [
-              'Full or partial application depending on your needs.',
-              'Protection of sensitive areas: bonnet, bumpers, mirrors.',
-              'Self-healing film for micro-scratches.',
-              'Professional maintenance and touch-ups.',
-              'Pre-cut PPF for fast, perfectly fitted protection.',
-            ],
-          },
-          {
-            title: 'WHY PPF?',
-            items: [
-              'Maintains your vehicle’s value.',
-              'Protects your investment.',
-              'Saves you money.',
-            ],
-          },
-        ],
         cta: 'Discover PPF',
       },
       {
@@ -104,17 +95,9 @@
     ],
     ppf: {
       label: 'PPF technology',
-      title: 'PPF',
       accent: 'PROTECTION, LAYER BY LAYER',
       intro: 'A premium TPU film made of several layers, applied to the bodywork to form an invisible shield.',
       cta: 'Discover PPF',
-      promo: {
-        badge: 'Promotion',
-        title: 'Special offer on PPF',
-        text: 'Take advantage of our current promotion on PPF paint protection.',
-        cta: 'Get the offer',
-        message: 'Hello LAVOITURE, I would like to take advantage of the PPF promotion.',
-      },
       features: [
         { title: 'ANTI-SCRATCH', text: 'Protects against everyday micro-scratches.' },
         { title: 'ANTI-STONE CHIP', text: 'Resists impacts and stone chips on the road.' },
@@ -152,22 +135,22 @@
   },
   reviews: {
     label: 'Reviews',
-    title: 'THEY TRUST US',
+    title: 'THEY TRUSTED US',
     accent: 'CUSTOMER REVIEWS',
     intro: 'Reviews published by our clients on Google.',
     meta: [
-      '1 review · 3 weeks ago · New',
       'Local Guide · 11 reviews · 37 photos · a year ago',
       'Local Guide · 32 reviews · 6 photos · 2 years ago',
       'Local Guide · 15 reviews · 22 photos · 2 years ago',
       '1 review · 2 years ago',
+      '1 review · 3 weeks ago · New',
     ],
     summary: '5 reviews · 5 stars',
     cta: 'Book a service',
   },
   contact: {
     label: 'Contact',
-    title: 'LET’S BOOK YOUR APPOINTMENT',
+    title: 'BOOK AN APPOINTMENT',
     intro: 'Fill in the form: your request goes straight to WhatsApp.',
     form: {
       name: 'Name',

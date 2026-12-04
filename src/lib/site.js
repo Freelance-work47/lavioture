@@ -58,11 +58,6 @@ export const navLinks = [
 /** Google reviews — names and wording kept exactly as published. */
 export const reviews = [
   {
-    name: 'Noufel Ammari',
-    initials: 'NA',
-    quote: 'Laeziz machaalah professionnel 🫶🏼 …',
-  },
-  {
     name: 'Maya Aitbelkacem',
     initials: 'MA',
     quote:
@@ -85,5 +80,10 @@ export const reviews = [
     initials: 'حز',
     quote:
       'Excellent company, Li Yakhadmou Tema, they are very professional, Yakhadmou M’en 9albhom, bravo Lavoiture-Algerie, you are the best!',
+  },
+  {
+    name: 'Noufel Ammari',
+    initials: 'NA',
+    quote: 'Laeziz machaalah professionnel 🫶🏼 …',
   },
 ];

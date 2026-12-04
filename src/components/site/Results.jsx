@@ -1,6 +1,5 @@
 ﻿import SectionHeading from '@/components/site/SectionHeading';
 import ResultFrame from '@/components/site/ResultFrame';
-import SplitVideoFrame from '@/components/site/SplitVideoFrame';
 import { videos } from '@/lib/site';
 import { useLang } from '@/lib/i18n';
 
@@ -19,15 +18,17 @@ export default function Results() {
       <div className="relative mx-auto max-w-[1400px] px-5 sm:px-8">
         <SectionHeading label={r.label} title={r.title} intro={r.intro} />
 
-        <div className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-5">
+        <div className="mt-12 grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5 lg:gap-5">
           <ResultFrame src={videos.film.results} name={r.names.film} />
           <ResultFrame src={videos.ppf.results} name={r.names.ppf} />
           <ResultFrame src={videos.wash.results} name={r.names.wash} />
-          <SplitVideoFrame
-            top={{ src: videos.detailing.extResults }}
-            bottom={{ src: videos.detailing.intResults }}
-            topLabel={r.ext}
-            bottomLabel={r.int}
+          <ResultFrame
+            src={videos.detailing.extResults}
+            name={`${r.names.detailing} · ${r.ext}`}
+          />
+          <ResultFrame
+            src={videos.detailing.intResults}
+            name={`${r.names.detailing} · ${r.int}`}
           />
         </div>
 

@@ -32,7 +32,7 @@ export default function Hero() {
       />
 
       <div className="absolute inset-0" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/35 to-ink/55" />
+      <div className="absolute inset-0 " />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink to-transparent" />
 
       <div className="relative mx-auto flex min-h-[100svh] max-w-[1400px] flex-col items-center justify-center px-5 pb-24 pt-32 text-center sm:px-8">
@@ -59,9 +59,26 @@ export default function Hero() {
 
           <motion.p
             variants={up(0.1)}
-            className="mx-auto mt-6 max-w-xl text-[15px] leading-relaxed text-white/85 sm:text-base"
+            className="mx-auto mt-6 max-w-xl text-[15px] leading-[1.65] text-white/85 sm:text-base"
           >
-            {t.hero.text}
+            {t.hero.textLines ? (
+              <>
+                {t.hero.textLines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+                <span className="mt-3 flex items-center justify-center gap-3">
+                  <span className="h-px w-8 bg-gradient-to-r from-transparent to-gold/90 sm:w-12" />
+                  <span className="font-display text-[clamp(1.45rem,3.8vw,2.35rem)] font-bold leading-none tracking-[0.12em] text-white [text-shadow:0_2px_18px_rgba(255,255,255,0.55),0_8px_30px_rgba(0,0,0,0.75)]">
+                    {t.hero.textEmphasis}.
+                  </span>
+                  <span className="h-px w-8 bg-gradient-to-l from-transparent to-gold/90 sm:w-12" />
+                </span>
+              </>
+            ) : (
+              t.hero.text
+            )}
           </motion.p>
 
           <motion.div

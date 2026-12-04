@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion';
 import VideoFrame from '@/components/site/VideoFrame';
 import { requestService } from '@/lib/booking';
+import { waLink } from '@/lib/site';
 
 export default function ServiceRow({ row, index, video, poster = '', reversed = false }) {
   const num = String(index + 1).padStart(2, '0');
@@ -29,8 +30,10 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
 
       <div className={reversed ? 'lg:order-1' : ''}>
         <div className="flex items-center gap-3">
-          <span className="font-mono text-[10px] tracking-[0.24em] text-racing">{num}</span>
-          <span className="h-[2px] w-8 bg-racing" />
+          <span className={`font-mono text-[10px] tracking-[0.24em] ${row.id === 'ppf' ? 'text-gold' : 'text-racing'}`}>
+            {num}
+          </span>
+          <span className={`h-[2px] w-8 ${row.id === 'ppf' ? 'bg-gold' : 'bg-racing'}`} />
           <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink/70">
             {row.tag}
           </span>
@@ -38,7 +41,9 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
 
         <h3 className="mt-4 font-display text-[clamp(1.6rem,3.2vw,2.6rem)] uppercase leading-[1] text-ink">
           {row.title}
-          <span className="mt-1 block text-racing">{row.accent}</span>
+          <span className={`mt-1 block ${row.id === 'ppf' ? 'text-gold' : 'text-racing'}`}>
+            {row.accent}
+          </span>
         </h3>
 
         <p className="mt-5 text-[16px] leading-relaxed text-ink">{row.desc}</p>
@@ -80,10 +85,39 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
           </ul>
         )}
 
+        {row.promo && (
+          <div className="mt-7 flex flex-col items-start gap-4 rounded-2xl border border-gold/60 bg-gold/95 p-5 shadow-[0_24px_50px_-38px_rgba(23,23,23,0.75)] sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-start gap-3">
+              <span className="mt-0.5 rounded-full bg-ink px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.2em] text-gold">
+                {row.promo.badge}
+              </span>
+              <div>
+                <p className="font-display text-[17px] uppercase leading-tight text-ink">
+                  {row.promo.title}
+                </p>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-ink/75">{row.promo.text}</p>
+              </div>
+            </div>
+            <a
+              href={waLink(row.promo.message)}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-ink px-7 py-4 font-mono text-[12px] font-semibold uppercase tracking-[0.18em] text-gold shadow-[0_12px_28px_-12px_rgba(23,23,23,0.75)] transition-all duration-300 hover:-translate-y-1 hover:bg-racing hover:text-white hover:shadow-[0_18px_36px_-14px_rgba(181,18,42,0.65)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:w-auto"
+            >
+              {row.promo.cta}
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
+            </a>
+          </div>
+        )}
+
         <button
           type="button"
           onClick={() => requestService(row.id)}
-          className="group mt-7 inline-flex items-center gap-3 rounded-full border border-racing px-6 py-3.5 font-mono text-[10.5px] uppercase tracking-[0.18em] text-racing transition-colors duration-300 hover:bg-racing hover:text-white"
+          className={`group mt-7 inline-flex items-center gap-3 rounded-full px-6 py-3.5 font-mono text-[10.5px] uppercase tracking-[0.18em] transition-colors duration-300 ${
+            row.id === 'ppf'
+              ? 'bg-gold text-ink hover:bg-ink hover:text-gold'
+              : 'border border-racing text-racing hover:bg-racing hover:text-white'
+          }`}
         >
           {row.cta}
           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
