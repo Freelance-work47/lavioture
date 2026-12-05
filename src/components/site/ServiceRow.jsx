@@ -86,23 +86,23 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
         )}
 
         {row.promo && (
-          <div className="mt-7 flex flex-col items-start gap-4 rounded-2xl border border-gold/60 bg-gold/95 p-5 shadow-[0_24px_50px_-38px_rgba(23,23,23,0.75)] sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-7 flex flex-col items-start gap-4 rounded-2xl border border-white/60 bg-racing p-5 shadow-[0_24px_50px_-38px_rgba(181,18,42,0.75)] sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-start gap-3">
-              <span className="mt-0.5 rounded-full bg-ink px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.2em] text-gold">
+              <span className="mt-0.5 rounded-full bg-white px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.2em] text-racing">
                 {row.promo.badge}
               </span>
               <div>
-                <p className="font-display text-[17px] uppercase leading-tight text-ink">
+                <p className="font-display text-[17px] uppercase leading-tight text-white">
                   {row.promo.title}
                 </p>
-                <p className="mt-1 text-[12.5px] leading-relaxed text-ink/75">{row.promo.text}</p>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-white/80">{row.promo.text}</p>
               </div>
             </div>
             <a
               href={waLink(row.promo.message)}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-ink px-7 py-4 font-mono text-[12px] font-semibold uppercase tracking-[0.18em] text-gold shadow-[0_12px_28px_-12px_rgba(23,23,23,0.75)] transition-all duration-300 hover:-translate-y-1 hover:bg-racing hover:text-white hover:shadow-[0_18px_36px_-14px_rgba(181,18,42,0.65)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink sm:w-auto"
+              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-mono text-[12px] font-semibold uppercase tracking-[0.18em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
             >
               {row.promo.cta}
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />

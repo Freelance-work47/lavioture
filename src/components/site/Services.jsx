@@ -35,7 +35,7 @@ export default function Services() {
                     className="pointer-events-none absolute inset-0 bg-[linear-gradient(115deg,transparent_38%,rgba(255,255,255,0.85)_49%,transparent_60%)]"
                   />
                   <div aria-hidden className="pointer-events-none absolute inset-0 grid-etch-dark opacity-50" />
-                  <PrecisionLogo className="absolute right-5 top-5 z-10 sm:right-8 sm:top-8 lg:right-14 lg:top-10" />
+                  <PrecisionLogo className="relative z-10 mb-8 ml-auto w-fit md:absolute md:right-8 md:top-8 md:mb-0 lg:right-14 lg:top-10" />
                   <div className="relative">
                     <ServiceRow row={row} index={i} video={ROW_VIDEOS[row.id]} />
                     <div className="mt-12 border-t border-ink/15 pt-12 lg:mt-16 lg:pt-14">
