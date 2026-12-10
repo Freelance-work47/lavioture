@@ -89,7 +89,7 @@ export default function VideoFrame({
         {badge && (
           <div className="pointer-events-none absolute start-4 top-4 flex items-center gap-2 rounded-full bg-ink/70 px-3 py-1.5 backdrop-blur-md">
             <Play className="h-3 w-3 fill-gold text-gold" />
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white">{badge}</span>
+            <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-white">{badge}</span>
           </div>
         )}
       </div>

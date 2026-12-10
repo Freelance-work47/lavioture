@@ -18,7 +18,7 @@ export default function PpfDetail({ ppf }) {
           </span>
         </div>
 
-        <p className="mt-5 font-heading text-[clamp(1.1rem,1.8vw,1.45rem)] font-bold uppercase tracking-[0.12em] text-gold">
+        <p className="mt-5 font-display text-[clamp(1.6rem,3.1vw,2.3rem)] font-extrabold uppercase leading-tight tracking-[0.08em] text-gold">
           {ppf.accent}
         </p>
         <p className="mt-4 max-w-xl text-[17px] font-medium leading-relaxed text-ink sm:text-[18px]">
@@ -49,7 +49,7 @@ export default function PpfDetail({ ppf }) {
           </div>
 
           <div className="mt-9">
-            <p className="font-heading text-[clamp(0.95rem,1.2vw,1.15rem)] font-bold uppercase tracking-[0.16em] text-gold">
+            <p className="font-display text-[clamp(1.3rem,1.8vw,1.7rem)] font-extrabold uppercase tracking-[0.12em] text-gold">
               {ppf.whyTitle}
             </p>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -93,7 +93,7 @@ export default function PpfDetail({ ppf }) {
           <button
             type="button"
             onClick={() => requestService('ppf')}
-            className="group mt-8 inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold px-6 py-3.5 font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink transition-colors duration-300 hover:bg-ink hover:text-gold"
+            className="group mt-8 inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold px-6 py-4 font-mono text-[12px] font-semibold uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:bg-ink hover:text-gold"
           >
             {ppf.cta}
             <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />

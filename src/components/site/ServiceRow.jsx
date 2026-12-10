@@ -23,7 +23,7 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
           src={video}
           poster={poster}
           label={`${row.title} — LAVOITURE`}
-          badge={row.tag}
+          badge={row.id === 'ppf' ? 'PPF' : row.tag}
           ratio="aspect-[4/3]"
         />
       </div>
@@ -41,7 +41,7 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
 
         <h3 className="mt-4 font-display text-[clamp(1.6rem,3.2vw,2.6rem)] uppercase leading-[1] text-ink">
           {row.title}
-          <span className={`mt-1 block ${row.id === 'ppf' ? 'text-gold' : 'text-racing'}`}>
+          <span className={`mt-1 block ${row.id === 'ppf' ? 'text-[clamp(1.8rem,3.6vw,3rem)] font-bold leading-[0.95] text-gold' : 'text-racing'}`}>
             {row.accent}
           </span>
         </h3>
@@ -86,23 +86,23 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
         )}
 
         {row.promo && (
-          <div className="mt-7 flex flex-col items-start gap-4 rounded-2xl border border-white/60 bg-racing p-5 shadow-[0_24px_50px_-38px_rgba(181,18,42,0.75)] sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-start gap-3">
-              <span className="mt-0.5 rounded-full bg-white px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.2em] text-racing">
+          <div className="mt-7 flex flex-col items-start gap-5 rounded-2xl border border-gold/40 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] sm:flex-row sm:items-center sm:justify-between sm:p-7">
+            <div className="flex min-w-0 items-start gap-3">
+              <span className="mt-0.5 shrink-0 rounded-full bg-white px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-racing">
                 {row.promo.badge}
               </span>
-              <div>
-                <p className="font-display text-[17px] uppercase leading-tight text-white">
+              <div className="min-w-0">
+                <p className="font-display text-[clamp(1.1rem,2vw,1.55rem)] font-bold uppercase leading-tight text-white">
                   {row.promo.title}
                 </p>
-                <p className="mt-1 text-[12.5px] leading-relaxed text-white/80">{row.promo.text}</p>
+                <p className="mt-2 text-[14px] leading-relaxed text-white/90">{row.promo.text}</p>
               </div>
             </div>
             <a
               href={waLink(row.promo.message)}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-mono text-[12px] font-semibold uppercase tracking-[0.18em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
+              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-mono text-[13px] font-bold uppercase tracking-[0.16em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
             >
               {row.promo.cta}
               <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
@@ -113,7 +113,7 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
         <button
           type="button"
           onClick={() => requestService(row.id)}
-          className={`group mt-7 inline-flex items-center gap-3 rounded-full px-6 py-3.5 font-mono text-[10.5px] uppercase tracking-[0.18em] transition-colors duration-300 ${
+          className={`group mt-7 inline-flex items-center gap-3 rounded-full px-6 py-3.5 font-mono text-[12px] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ${
             row.id === 'ppf'
               ? 'bg-gold text-ink hover:bg-ink hover:text-gold'
               : 'border border-racing text-racing hover:bg-racing hover:text-white'
