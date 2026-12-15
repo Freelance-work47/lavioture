@@ -53,7 +53,8 @@
         ],
         promo: {
           badge: 'Special offer',
-          title: 'PRO LIFT + PRO POLISH: ONLY 24,500 DA',
+          title: 'PRO LIFT + PRO POLISH ONLY',
+          price: '24,500 DA',
           text: 'Enjoy our current promotion on premium detailing.',
           cta: 'Promotion',
           message: 'Hello LAVOITURE, I would like to take advantage of the detailing promotion.',

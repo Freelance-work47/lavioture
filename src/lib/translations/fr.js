@@ -53,7 +53,8 @@
         ],
         promo: {
           badge: 'Offre spéciale',
-          title: 'LIFTING PRO + LUSTRAGE PRO : A SEULEMENT 24 500 DA',
+          title: 'LIFTING PRO + LUSTRAGE PRO SEULEMENT',
+          price: '24 500 DA',
           text: 'Profitez de notre promotion en cours sur le detailing premium.',
           cta: 'Promotion',
           message: 'Bonjour LAVOITURE, je souhaite profiter de la promotion sur le detailing.',

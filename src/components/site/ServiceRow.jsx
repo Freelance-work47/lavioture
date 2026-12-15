@@ -30,18 +30,18 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
 
       <div className={reversed ? 'lg:order-1' : ''}>
         <div className="flex items-center gap-3">
-          <span className={`font-mono text-[10px] tracking-[0.24em] ${row.id === 'ppf' ? 'text-gold' : 'text-racing'}`}>
+          <span className={`font-mono text-[10px] tracking-[0.24em] ${row.id === 'ppf' ? 'text-[#F59E0B]' : 'text-racing'}`}>
             {num}
           </span>
-          <span className={`h-[2px] w-8 ${row.id === 'ppf' ? 'bg-gold' : 'bg-racing'}`} />
+          <span className={`h-[2px] w-8 ${row.id === 'ppf' ? 'bg-[#F59E0B]' : 'bg-racing'}`} />
           <span className="font-mono text-[11px] uppercase tracking-[0.24em] text-ink/70">
             {row.tag}
           </span>
         </div>
 
-        <h3 className="mt-4 font-display text-[clamp(1.6rem,3.2vw,2.6rem)] uppercase leading-[1] text-ink">
+        <h3 className={`mt-4 font-display text-[clamp(1.6rem,3.2vw,2.6rem)] uppercase leading-[1] text-ink ${row.id === 'ppf' ? 'tracking-[0.08em]' : ''}`}>
           {row.title}
-          <span className={`mt-1 block ${row.id === 'ppf' ? 'text-[clamp(1.8rem,3.6vw,3rem)] font-bold leading-[0.95] text-gold' : 'text-racing'}`}>
+          <span className={`mt-1 block ${row.id === 'ppf' ? 'text-[clamp(1.8rem,3.6vw,3rem)] font-bold leading-[0.95] tracking-[0.08em] text-[#F59E0B]' : 'text-racing'}`}>
             {row.accent}
           </span>
         </h3>
@@ -49,7 +49,7 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
         <p className="mt-5 text-[16px] leading-relaxed text-ink">{row.desc}</p>
 
         {row.slogan && (
-          <p className="mt-5 border-s-2 border-gold ps-4 font-mono text-[11px] uppercase leading-relaxed tracking-[0.12em] text-ink">
+          <p className="mt-5 border-s-2 border-[#F59E0B] ps-4 font-mono text-[11px] uppercase leading-relaxed tracking-[0.12em] text-ink">
             {row.slogan}
           </p>
         )}
@@ -85,37 +85,12 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
           </ul>
         )}
 
-        {row.promo && (
-          <div className="mt-7 flex flex-col items-start gap-5 rounded-2xl border border-gold/40 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] sm:flex-row sm:items-center sm:justify-between sm:p-7">
-            <div className="flex min-w-0 items-start gap-3">
-              <span className="mt-0.5 shrink-0 rounded-full bg-white px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-racing">
-                {row.promo.badge}
-              </span>
-              <div className="min-w-0">
-                <p className="font-display text-[clamp(1.1rem,2vw,1.55rem)] font-bold uppercase leading-tight text-white">
-                  {row.promo.title}
-                </p>
-                <p className="mt-2 text-[14px] leading-relaxed text-white/90">{row.promo.text}</p>
-              </div>
-            </div>
-            <a
-              href={waLink(row.promo.message)}
-              target="_blank"
-              rel="noreferrer"
-              className="group inline-flex w-full shrink-0 items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-mono text-[13px] font-bold uppercase tracking-[0.16em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
-            >
-              {row.promo.cta}
-              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
-            </a>
-          </div>
-        )}
-
         <button
           type="button"
           onClick={() => requestService(row.id)}
           className={`group mt-7 inline-flex items-center gap-3 rounded-full px-6 py-3.5 font-mono text-[12px] font-semibold uppercase tracking-[0.14em] transition-colors duration-300 ${
             row.id === 'ppf'
-              ? 'bg-gold text-ink hover:bg-ink hover:text-gold'
+              ? 'bg-[#F59E0B] text-ink hover:bg-ink hover:text-[#F59E0B]'
               : 'border border-racing text-racing hover:bg-racing hover:text-white'
           }`}
         >
@@ -123,6 +98,34 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
         </button>
       </div>
+
+      {row.promo && (
+        <div className="mt-7 flex min-h-48 w-full flex-col items-stretch gap-5 rounded-2xl border border-[#F59E0B]/50 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] lg:order-3 lg:col-span-2 sm:flex-row sm:items-center sm:p-7">
+          <div className="mx-12 flex min-w-0 flex-col items-start gap-3 sm:flex-1">
+            <span className="mt-0.5 shrink-0 rounded-full bg-white px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-racing">
+              {row.promo.badge}
+            </span>
+            <div className="w-full min-w-0">
+              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold uppercase leading-tight text-white">
+                {row.promo.title}
+              </p>
+              <p className="mt-2 w-full text-left font-display text-[clamp(2.5rem,7vw,5.5rem)] font-bold uppercase leading-none text-white">
+                {row.promo.price}
+              </p>
+              <p className="mt-3 text-[16px] leading-relaxed text-white/90">{row.promo.text}</p>
+            </div>
+          </div>
+          <a
+            href={waLink(row.promo.message)}
+            target="_blank"
+            rel="noreferrer"
+            className="group mx-16 inline-flex w-fit shrink-0 items-center justify-center gap-3 self-end rounded-full bg-white px-8 py-4 font-mono text-[14px] font-bold uppercase tracking-[0.16em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:ms-auto sm:self-center"
+          >
+            {row.promo.cta}
+            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
+          </a>
+        </div>
+      )}
     </motion.article>
   );
 }
