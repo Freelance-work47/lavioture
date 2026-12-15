@@ -106,13 +106,13 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
               {row.promo.badge}
             </span>
             <div className="w-full min-w-0">
-              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold uppercase leading-tight text-white">
+              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold uppercase leading-tight tracking-[0.08em] text-white">
                 {row.promo.title}
               </p>
-              <p className="mt-2 w-full text-left font-display text-[clamp(2.5rem,7vw,5.5rem)] font-bold uppercase leading-none text-white">
+              <p className="mt-2 w-full text-left font-display text-[clamp(2.5rem,7vw,5.5rem)] font-bold uppercase leading-none tracking-[0.06em] text-white">
                 {row.promo.price}
               </p>
-              <p className="mt-3 text-[16px] leading-relaxed text-white/90">{row.promo.text}</p>
+              <p className="mt-3 text-[16px] leading-relaxed tracking-[0.02em] text-white/90">{row.promo.text}</p>
             </div>
           </div>
           <a
