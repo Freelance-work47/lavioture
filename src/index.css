@@ -45,25 +45,6 @@
     --sidebar-ring: 351 82% 39%;
   }
 
-  .dark {
-    --background: 0 0% 9%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 12%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 12%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 351 82% 39%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 16%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 16%;
-    --muted-foreground: 0 0% 65%;
-    --accent: 48 100% 48%;
-    --accent-foreground: 0 0% 9%;
-    --border: 0 0% 20%;
-    --input: 0 0% 20%;
-    --ring: 351 82% 39%;
-  }
 }
 
 @layer base {
