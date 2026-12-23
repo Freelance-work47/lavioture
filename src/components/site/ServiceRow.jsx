@@ -108,9 +108,14 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
               </span>
             )}
             <div className="w-full min-w-0">
-              <p className="w-full whitespace-nowrap font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold leading-tight tracking-[0.08em] text-white">
+              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-semibold leading-tight tracking-[0.08em] text-white">
                 {row.promo.title}
               </p>
+              {row.promo.secondLine && (
+                <p className="mt-2 w-full font-display text-[clamp(1.2rem,2.2vw,1.6rem)] font-semibold leading-tight text-white">
+                  {row.promo.secondLine}
+                </p>
+              )}
               {row.promo.badgeBelowTitle && (
                 <p className="mt-2 w-full font-display text-[clamp(1.2rem,2.2vw,1.6rem)] leading-tight text-white">
                   {row.promo.badge}

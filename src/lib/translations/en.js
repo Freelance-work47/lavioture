@@ -53,7 +53,8 @@
         ],
         promo: {
           badge: 'SPECIAL OFFER',
-          title: 'PROFESSIONAL DEEP CLEANING + PROFESSIONAL POLISHING ONLY',
+          title: 'PROFESSIONAL DEEP CLEANING + PROFESSIONAL POLISHING',
+          secondLine: 'ONLY',
           price: '24,500 DA',
           text: '',
           cta: 'Promotion',

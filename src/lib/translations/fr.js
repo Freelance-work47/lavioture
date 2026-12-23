@@ -52,9 +52,10 @@
           'Detailing intérieur et extérieur', 'Jantes & pneus', 'Vitres hydrophobes',
         ],
         promo: {
-          badge: '',
-          title: 'Lifting pro + lustrage pro À seulement',
+          badge: 'À seulement',
+          title: 'Lifting pro + lustrage pro',
           price: '24500 da',
+          badgeBelowTitle: true,
           text: '',
           cta: 'Promotion',
           message: 'Bonjour LAVOITURE, je souhaite profiter de la promotion sur le detailing.',
