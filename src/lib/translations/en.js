@@ -52,10 +52,10 @@
           'Interior and exterior detailing', 'Wheels & tyres', 'Hydrophobic glass',
         ],
         promo: {
-          badge: 'Special offer',
-          title: 'PRO LIFT + PRO POLISH ONLY',
+          badge: 'SPECIAL OFFER',
+          title: 'PROFESSIONAL DEEP CLEANING + PROFESSIONAL POLISHING ONLY',
           price: '24,500 DA',
-          text: 'Enjoy our current promotion on premium detailing.',
+          text: '',
           cta: 'Promotion',
           message: 'Hello LAVOITURE, I would like to take advantage of the detailing promotion.',
         },

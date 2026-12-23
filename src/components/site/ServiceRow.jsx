@@ -102,17 +102,26 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
       {row.promo && (
         <div className="mt-7 flex min-h-48 w-full flex-col items-stretch gap-5 rounded-2xl border border-[#F59E0B]/50 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] lg:order-3 lg:col-span-2 sm:flex-row sm:items-center sm:p-7">
           <div className="mx-12 flex min-w-0 flex-col items-start gap-3 sm:flex-1">
-            <span className="mt-0.5 shrink-0 rounded-full bg-white px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-racing">
-              {row.promo.badge}
-            </span>
+            {row.promo.badge && !row.promo.badgeBelowTitle && (
+              <span className="mt-0.5 shrink-0 rounded-full bg-white px-4 py-2 font-mono text-[11px] font-bold tracking-[0.16em] text-racing">
+                {row.promo.badge}
+              </span>
+            )}
             <div className="w-full min-w-0">
-              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold uppercase leading-tight tracking-[0.08em] text-white">
+              <p className="w-full whitespace-nowrap font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold leading-tight tracking-[0.08em] text-white">
                 {row.promo.title}
               </p>
+              {row.promo.badgeBelowTitle && (
+                <p className="mt-2 w-full font-display text-[clamp(1.2rem,2.2vw,1.6rem)] leading-tight text-white">
+                  {row.promo.badge}
+                </p>
+              )}
               <p className="mt-2 w-full text-left font-display text-[clamp(2.5rem,7vw,5.5rem)] font-bold uppercase leading-none tracking-[0.06em] text-white">
                 {row.promo.price}
               </p>
-              <p className="mt-3 text-[16px] leading-relaxed tracking-[0.02em] text-white/90">{row.promo.text}</p>
+              {row.promo.text && (
+                <p className="mt-3 text-[16px] leading-relaxed tracking-[0.02em] text-white/90">{row.promo.text}</p>
+              )}
             </div>
           </div>
           <a
