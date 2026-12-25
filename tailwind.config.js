@@ -78,6 +78,7 @@ module.exports = {
   			heading: ['Space Grotesk', 'var(--font-heading)'],
   			body: ['Inter', 'var(--font-body)'],
   			display: ['Anton', 'var(--font-display)'],
+  			promo: ['Plus Jakarta Sans', 'Inter', 'ui-sans-serif', 'sans-serif'],
   			mono: ['JetBrains Mono', 'var(--font-mono)']
   		},
   		keyframes: {

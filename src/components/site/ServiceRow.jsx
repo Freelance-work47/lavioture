@@ -100,32 +100,32 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
       </div>
 
       {row.promo && (
-        <div className="mt-7 flex min-h-48 w-full flex-col items-stretch gap-5 rounded-2xl border border-[#F59E0B]/50 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] lg:order-3 lg:col-span-2 sm:flex-row sm:items-center sm:p-7">
-          <div className="mx-12 flex min-w-0 flex-col items-start gap-3 sm:flex-1">
+        <div className="relative mt-7 flex min-h-48 w-full flex-col items-stretch gap-5 rounded-2xl border border-[#F59E0B]/50 bg-gradient-to-br from-racing via-racing to-electricdeep p-6 shadow-[0_28px_58px_-36px_rgba(181,18,42,0.85)] lg:order-3 lg:col-span-2 sm:flex-row sm:items-center sm:px-10 sm:py-8 lg:px-12">
+          <div className="flex min-w-0 flex-col items-start gap-3 sm:flex-1 rtl:items-end">
             {row.promo.badge && !row.promo.badgeBelowTitle && (
-              <span className="mt-0.5 shrink-0 rounded-full bg-white px-4 py-2 font-mono text-[11px] font-bold tracking-[0.16em] text-racing">
+              <span className="mt-0.5 shrink-0 rounded-full bg-white px-4 py-2 font-promo text-[11px] font-bold uppercase tracking-[0.18em] text-racing rtl:absolute rtl:left-10 rtl:top-8 rtl:font-body rtl:text-[12px] rtl:tracking-normal">
                 {row.promo.badge}
               </span>
             )}
-            <div className="w-full min-w-0">
-              <p className="w-full font-display text-[clamp(1.5rem,2.8vw,2.1rem)] font-semibold leading-tight tracking-[0.08em] text-white">
+            <div className="w-full min-w-0 rtl:text-right">
+              <p className="w-full whitespace-nowrap text-[clamp(1.35rem,2.1vw,1.75rem)] font-promo font-medium uppercase leading-[1.18] tracking-[0.035em] text-white rtl:whitespace-normal rtl:text-right rtl:text-[clamp(1.55rem,2.8vw,2.15rem)] rtl:font-semibold rtl:leading-[1.3] rtl:tracking-normal">
                 {row.promo.title}
               </p>
               {row.promo.secondLine && (
-                <p className="mt-2 w-full font-display text-[clamp(1.2rem,2.2vw,1.6rem)] font-semibold leading-tight text-white">
+                <p className="mt-1 w-full text-[clamp(1.2rem,2vw,1.55rem)] font-promo font-medium uppercase leading-[1.18] tracking-[0.06em] text-white rtl:text-right rtl:text-[clamp(1.45rem,2.6vw,2rem)] rtl:font-semibold rtl:leading-[1.3] rtl:tracking-normal">
                   {row.promo.secondLine}
                 </p>
               )}
               {row.promo.badgeBelowTitle && (
-                <p className="mt-2 w-full font-display text-[clamp(1.2rem,2.2vw,1.6rem)] leading-tight text-white">
+                <p className="mt-1 w-full font-promo text-[clamp(1.1rem,2vw,1.5rem)] font-medium leading-[1.18] text-white rtl:text-center rtl:text-[clamp(1.45rem,2.6vw,2rem)] rtl:font-semibold">
                   {row.promo.badge}
                 </p>
               )}
-              <p className="mt-2 w-full text-left font-display text-[clamp(2.5rem,7vw,5.5rem)] font-bold uppercase leading-none tracking-[0.06em] text-white">
+              <p className="mt-3 w-full text-left font-promo text-[clamp(3.25rem,6.5vw,5.25rem)] font-extrabold uppercase leading-none tracking-[0.01em] text-white rtl:text-right rtl:text-[clamp(3.75rem,7vw,5.75rem)]">
                 {row.promo.price}
               </p>
               {row.promo.text && (
-                <p className="mt-3 text-[16px] leading-relaxed tracking-[0.02em] text-white/90">{row.promo.text}</p>
+                <p className="mt-3 font-promo text-[16px] leading-relaxed tracking-[0.02em] text-white/90">{row.promo.text}</p>
               )}
             </div>
           </div>
@@ -133,7 +133,7 @@ export default function ServiceRow({ row, index, video, poster = '', reversed = 
             href={waLink(row.promo.message)}
             target="_blank"
             rel="noreferrer"
-            className="group mx-16 inline-flex w-fit shrink-0 items-center justify-center gap-3 self-end rounded-full bg-white px-8 py-4 font-mono text-[14px] font-bold uppercase tracking-[0.16em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:ms-auto sm:self-center"
+            className="group inline-flex w-fit shrink-0 items-center justify-center gap-3 self-end rounded-full bg-white px-7 py-4 font-promo text-[13px] font-bold uppercase tracking-[0.18em] text-racing shadow-[0_12px_28px_-12px_rgba(255,255,255,0.45)] transition-all duration-300 hover:-translate-y-1 hover:bg-white/90 hover:text-racing hover:shadow-[0_18px_36px_-14px_rgba(255,255,255,0.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:ms-8 sm:self-center"
           >
             {row.promo.cta}
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
